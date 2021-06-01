@@ -1,4 +1,4 @@
-# Deja View
+# Deja View (Microsoft Word Add In)
 
 Deja View is a nifty lightweight Microsoft Word Add-In (VSTO) that automatically retains a document's 
 view settings internally.
