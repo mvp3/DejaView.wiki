@@ -35,7 +35,7 @@ This button will show the Deja View options dialog.
 
 #### Options Dialog
 
-![Options Dialog](https://dejaview.lexem.cc/images/options_dialog_1.0.1.png)
+![Options Dialog](https://dejaview.lexem.cc/images/options_dialog_1.0.3.png)
 
 ##### Enable Deja View
 This option allows a quick and easy means to temporarily enable / disable the Deja View add-in. 
@@ -157,7 +157,7 @@ Pull requests are welcome. For major changes, please open an issue first to disc
 Please make sure to update tests as appropriate.
 
 ## License
-Copyright 2023 M. V. Pereira
+Copyright 2024 M. V. Pereira
 
 Licensed under the Apache License, Version 2.0 (the "License");
 you may not use this file except in compliance with the License.
